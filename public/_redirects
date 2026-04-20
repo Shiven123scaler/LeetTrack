@@ -1,0 +1,2 @@
+# Redirects for SPA - send all routes to index.html
+/*    /index.html   200
